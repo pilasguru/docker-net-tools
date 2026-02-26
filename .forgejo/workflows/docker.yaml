@@ -16,6 +16,9 @@ jobs:
   docker:
     runs-on: linux
 
+    container:
+      image: git.rwy.pub/pilasguru/forgejo-runner-base:latest
+
     permissions:
       contents: read
       packages: write
